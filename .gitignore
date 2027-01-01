@@ -50,7 +50,6 @@ dmypy.json
 
 # IDE
 .idea/
-!.idea/misc.xml
 *.iml
 *.iws
 .vscode/
@@ -92,3 +91,11 @@ package-lock.json
 # Playwright CLI scratch + manual test screenshots
 /.playwright-cli/
 /*.png
+
+# AI tooling, plans and working notes stay local
+CLAUDE.md
+CLAUDE.local.md
+.github/copilot-instructions.md
+repomix-output.md
+repomix.config.json
+PLAN-*.md
